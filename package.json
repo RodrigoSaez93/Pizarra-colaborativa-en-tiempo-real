@@ -1,0 +1,15 @@
+{
+  "name": "pizarra-colaborativa",
+  "version": "1.0.0",
+  "description": "Pizarra colaborativa con HTML5 Canvas y WebSockets",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
